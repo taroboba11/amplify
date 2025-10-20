@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — Amplify</title>
+    <meta name="description" content="Contact Amplify with questions about programs, scholarships, and volunteering." />
+  <link rel="icon" href="https://i.ibb.co/PvgZ2dqD/Amplify-logo.png" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <a class="brand" href="index.html" aria-label="Amplify home">
+          <img src="https://i.ibb.co/PvgZ2dqD/Amplify-logo.png" alt="Amplify logo" />
+        </a>
+        <nav>
+          <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+          <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="team.html">Team</a>
+            <a href="past-programs.html">Past Programs</a>
+            <a href="upcoming-programs.html">Upcoming</a>
+            <a href="donate.html">Donate</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="container">
+          <h2 class="reveal">Contact Us</h2>
+          <p class="lead reveal">Send us a message. We'll respond within 2–3 business days.</p>
+
+          <div class="contact-form-container">
+            <form data-validate action="mailto:programs.amplify@gmail.com?subject=Website%20Contact" method="post" enctype="text/plain" class="contact-form">
+              <div class="form-group">
+                <label for="c-name">Name</label>
+                <input id="c-name" name="name" required placeholder="Your full name" />
+                <div class="error"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="c-email">Email</label>
+                <input id="c-email" name="email" type="email" required placeholder="your.email@example.com" />
+                <div class="error"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="c-message">Message</label>
+                <textarea id="c-message" name="message" required placeholder="Tell us how we can help you..."></textarea>
+                <div class="error"></div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="submit-btn">Send Message</button>
+                <a class="btn secondary" href="upcoming-programs.html">View Programs</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="brand-section">
+          <h3>Amplify</h3>
+          <p>Raising Confident Voices through accessible speech and debate education.</p>
+        </div>
+        <div class="links-grid">
+          <div class="link-group">
+            <h4>Programs</h4>
+            <ul>
+              <li><a href="upcoming-programs.html">Upcoming Programs</a></li>
+              <li><a href="past-programs.html">Past Programs</a></li>
+              <li><a href="team.html">Our Team</a></li>
+            </ul>
+          </div>
+          <div class="link-group">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="donate.html">Donate</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="upcoming-programs.html">Register</a></li>
+            </ul>
+          </div>
+          <div class="link-group">
+            <h4>About</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="team.html">Leadership</a></li>
+              <li><a href="past-programs.html">Impact</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="bottom">
+          <span>&copy; <span data-year></span> Amplify. All rights reserved.</span>
+          <div class="social">
+            <a href="contact.html">Contact</a>
+            <a href="donate.html">Donate</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+  </html>
+
+
